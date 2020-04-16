@@ -15,7 +15,7 @@
 * heading (the normalized form of the heading)
 * lccn:               
 ### 5.lcsh_headings
-### Library of Congress Subject Headings Authorized Heading
+### Library of Congress Subject Headings Authorized Headings
 * heading (the normalized form of the heading)
 * lccn:                
 ### 6.lcsh_variants
@@ -23,10 +23,10 @@
 * heading (the normalized form of the heading)
 * lccn:                
 ### 7.naf_headings
-### Library of Congress Name authority File
+### Library of Congress Name authority File Authorized Headings
 * heading (the normalized form of the heading)
 * lccn:                  
 ### 8.naf_variants
-### Library of Congress Name authority File
+### Library of Congress Name authority File Variant Headings
 * heading (the normalized form of the heading)
 * lccn:
