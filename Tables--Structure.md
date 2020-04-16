@@ -30,3 +30,9 @@
 ### Library of Congress Name authority File Variant Headings
 * heading (the normalized form of the heading)
 * lccn:
+### 9.lccn_to_marc
+### Library of Congress Control Number to MARC form of Heading
+* lccn
+* tag
+* indicators
+* subfields
